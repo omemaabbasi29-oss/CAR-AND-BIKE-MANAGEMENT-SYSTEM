@@ -113,5 +113,70 @@ static void displayVehicles() {
             System.out.println("----------------");
         }
     }
+}    
+static void bubbleSort() {
+
+    for (int i = 0; i < vehicles.size() - 1; i++) {
+        
+        for (int j = 0; j < vehicles.size() - 1 - i; j++) {
+
+            if (vehicles.get(j).price > vehicles.get(j + 1).price) {
+
+                Vehicle temp = vehicles.get(j);
+
+                vehicles.set(j, vehicles.get(j + 1));
+
+                vehicles.set(j + 1, temp);
+            }
+        }
+    }
+
+    System.out.println("Vehicles Sorted By Price!");
+}
+
+public static void main(String[] args) {
+
+    int choice;
+
+    do {
+
+        System.out.println("\n--- CAR AND BIKE MANAGEMENT SYSTEM ---");
+
+        System.out.println("1. Add Vehicle");
+        System.out.println("2. Display Vehicles");
+        System.out.println("3. Sort Vehicles By Price");
+        System.out.println("0. Exit");
+
+        System.out.print("Enter Your Choice: ");
+
+        choice = sc.nextInt();
+
+        switch (choice) {
+
+            case 1:
+                addVehicle();
+                break;
+
+            case 2:
+                displayVehicles();
+                break;
+
+            case 3:
+                bubbleSort();
+                break;
+
+            case 0:
+                System.out.println("Program Ended!");
+                break;
+
+            default:
+                System.out.println("Invalid Choice!");
+        }
+
+    } while (choice != 0);
 }
 }
+
+
+
+
