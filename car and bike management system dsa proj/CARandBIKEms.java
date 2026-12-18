@@ -148,7 +148,9 @@ static void searchVehicle(){
         System.out.println("Vehicle Not Found!");        
     }
 }
-static void deleteVehicle(){}
+static void deleteVehicle(){
+    System.out.println("Enter vehicle ID to delete:");
+}
 
 public static void main(String[] args) {
 
