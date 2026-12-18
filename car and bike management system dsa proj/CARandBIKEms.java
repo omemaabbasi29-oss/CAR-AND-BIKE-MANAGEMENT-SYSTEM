@@ -150,6 +150,7 @@ static void searchVehicle(){
 }
 static void deleteVehicle(){
     System.out.println("Enter vehicle ID to delete:");
+    int deleteID=sc.nextInt();
 }
 
 public static void main(String[] args) {
