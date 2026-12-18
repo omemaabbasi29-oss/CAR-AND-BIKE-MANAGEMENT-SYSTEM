@@ -135,7 +135,7 @@ static void bubbleSort() {
 }
 static void insertionSort(){
 for (int i = 1; i < vehicles.size(); i++){
-    
+
 }
 
 }
