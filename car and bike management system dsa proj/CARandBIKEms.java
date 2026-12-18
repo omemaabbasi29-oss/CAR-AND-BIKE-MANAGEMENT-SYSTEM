@@ -133,6 +133,7 @@ static void displayVehicles() {
 
     System.out.println("Vehicles Sorted By Price!");
 }
+static void searchVehicle
 public static void main(String[] args) {
 
     int choice;
