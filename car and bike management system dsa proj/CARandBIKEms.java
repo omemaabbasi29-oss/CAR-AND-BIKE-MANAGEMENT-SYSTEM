@@ -133,6 +133,22 @@ static void bubbleSort() {
 
     System.out.println("Vehicles Sorted By Price!");
 }
+static void searchVehicle(){
+    System.out.println("Enter Vehicle ID to Search:");
+    int searchId = sc.nextInt();
+    boolean found=false;
+    for (int i=0; i<vehicles.size(); i++){
+        if (vehicles.get(i).id==searchId){
+            vehicles.get(i).showdisplay();
+            found=true;
+            break;
+        }
+    }
+    if (!found){
+        System.out.println("Vehicle Not Found!");        
+    }
+}
+
 
 
 public static void main(String[] args) {
