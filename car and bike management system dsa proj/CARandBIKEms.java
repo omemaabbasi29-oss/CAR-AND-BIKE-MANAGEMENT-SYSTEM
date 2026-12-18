@@ -2,7 +2,7 @@ import java.util.*;
 class Vehicle{
 int id;
 String name;
-String type; 
+String type;
 double price;
 boolean rented; 
 
@@ -174,8 +174,5 @@ public static void main(String[] args) {
 
     } while (choice != 0);
 }
-
 }
-
-
 
