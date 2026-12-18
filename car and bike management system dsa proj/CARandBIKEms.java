@@ -133,7 +133,14 @@ static void displayVehicles() {
 
     System.out.println("Vehicles Sorted By Price!");
 }
-static void searchVehicle
+static void searchVehicle(){
+    System.out.println("Enter Vehicle ID to Search:");
+    int searchId = sc.nextInt();
+    boolean found=false;
+    for (int i=0; i<vehicles.size(); i++){
+        if ()
+    }
+}
 public static void main(String[] args) {
 
     int choice;
