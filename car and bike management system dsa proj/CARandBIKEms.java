@@ -52,7 +52,7 @@ class Bike extends Vehicle{
       System.out.println("ENGINE CC" + engineCC);
    }
 }
-public class CARandBIKEms {
+class CARandBIKEms {
 
 static Scanner sc = new Scanner(System.in);
 
@@ -134,6 +134,7 @@ static void bubbleSort() {
     System.out.println("Vehicles Sorted By Price!");
 }
 
+
 public static void main(String[] args) {
 
     int choice;
@@ -176,7 +177,4 @@ public static void main(String[] args) {
     } while (choice != 0);
 }
 }
-
-
-
-
+    
