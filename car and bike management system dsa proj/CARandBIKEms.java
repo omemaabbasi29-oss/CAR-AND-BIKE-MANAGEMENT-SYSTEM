@@ -154,7 +154,7 @@ public static void main(String[] args) {
 
     int choice;
 
-    do {
+    do{
 
         System.out.println("\n--- CAR AND BIKE MANAGEMENT SYSTEM ---");
 
