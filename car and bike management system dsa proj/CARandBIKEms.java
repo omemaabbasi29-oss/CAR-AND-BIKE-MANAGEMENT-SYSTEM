@@ -148,8 +148,7 @@ static void searchVehicle(){
         System.out.println("Vehicle Not Found!");        
     }
 }
-
-
+static void deleteVehicle(){}
 
 public static void main(String[] args) {
 
