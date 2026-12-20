@@ -141,8 +141,9 @@ for (int i = 1; i < vehicles.size(); i++){
             vehicles.set(j + 1, vehicles.get(j));
             j--;
         }
+    vehicles.set(j + 1, key);
 }
-
+System.out.println("Vehicles Sorted By Price Using Insertion Sort!");
 }
 static void searchVehicle(){
     System.out.println("Enter Vehicle ID to Search:");
