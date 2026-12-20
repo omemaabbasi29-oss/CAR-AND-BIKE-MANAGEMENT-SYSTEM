@@ -133,6 +133,12 @@ static void bubbleSort() {
 
     System.out.println("Vehicles Sorted By Price!");
 }
+static void insertionSort(){
+for (int i = 1; i < vehicles.size(); i++){
+    
+}
+
+}
 
 static void searchVehicle(){
     System.out.println("Enter Vehicle ID to Search:");
@@ -152,6 +158,8 @@ static void searchVehicle(){
 static void deleteVehicle(){
     System.out.println("Enter vehicle ID to delete:");
     int deleteID=sc.nextInt();
+    boolean found=false;
+    
 }
 
 public static void main(String[] args) {
