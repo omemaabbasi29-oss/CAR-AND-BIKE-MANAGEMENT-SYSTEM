@@ -152,6 +152,17 @@ static void deleteVehicle(){
     System.out.println("Enter vehicle ID to delete:");
     int deleteID=sc.nextInt();
     boolean found=false;
+    for(int i=0; i<vehicles.size(); i++){
+        if(vehicles.get(i)==deleteID){
+            vehicles.remove(id);
+               found=true;
+               break;
+            
+        }   
+    }
+    if (found==false){
+        System.out.println("Vehicle not found");
+    }
     
 }
 
