@@ -145,6 +145,15 @@ for (int i = 1; i < vehicles.size(); i++){
 }
 System.out.println("Vehicles Sorted By Price Using Insertion Sort!");
 }
+
+static void selectionSort() {
+        for (int i = 0; i < vehicles.size() - 1; i++) {
+            int minIndex = i;
+           for (int j = i + 1; j < vehicles.size(); j++) {
+                if (vehicles.get(j).id < vehicles.get(minIndex).id) {
+                    minIndex = j;
+                }
+            }  
 static void searchVehicle(){
     System.out.println("Enter Vehicle ID to Search:");
     int searchId = sc.nextInt();
