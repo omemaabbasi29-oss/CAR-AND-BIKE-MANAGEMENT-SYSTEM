@@ -133,7 +133,44 @@ static void bubbleSort() {
 
     System.out.println("Vehicles Sorted By Price!");
 }
+static void insertionSort(){
+for (int i = 1; i < vehicles.size(); i++){
+    
+}
 
+}
+static void searchVehicle(){
+    System.out.println("Enter Vehicle ID to Search:");
+    int searchId = sc.nextInt();
+    boolean found=false;
+    for (int i=0; i<vehicles.size(); i++){
+        if (vehicles.get(i).id==searchId){
+            vehicles.get(i).showdisplay();
+            found=true;
+            break;
+        }
+    }
+    if (!found){
+        System.out.println("Vehicle Not Found!");        
+    }
+}
+static void deleteVehicle(){
+    System.out.println("Enter vehicle ID to delete:");
+    int deleteID=sc.nextInt();
+    boolean found=false;
+    for(int i=0; i<vehicles.size(); i++){
+        if(vehicles.get(i)==deleteID){
+            vehicles.remove(id);
+               found=true;
+               break;
+            
+        }   
+    }
+    if (found==false){
+        System.out.println("Vehicle not found");
+    }
+    
+}
 public static void main(String[] args) {
 
     int choice;
