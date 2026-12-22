@@ -208,4 +208,18 @@ int choice;
             System.out.print("Enter Your Choice: ");
 
             choice = sc.nextInt();
+
+             switch (choice) {
+
+                case 1:
+                    addVehicle();
+                    break;
+
+                case 2:
+                    displayVehicles();
+                    break;
+
+                case 3:
+                    bubbleSort();
+                    break;
 }
