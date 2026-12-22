@@ -153,7 +153,9 @@ static void selectionSort() {
                 if (vehicles.get(j).id < vehicles.get(minIndex).id) {
                     minIndex = j;
                 }
-            }  
+            } 
+        }
+}         
 static void searchVehicle(){
     System.out.println("Enter Vehicle ID to Search:");
     int searchId = sc.nextInt();
