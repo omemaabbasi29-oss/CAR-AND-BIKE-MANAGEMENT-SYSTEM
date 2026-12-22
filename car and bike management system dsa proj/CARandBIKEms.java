@@ -154,8 +154,7 @@ static void selectionSort() {
                     minIndex = j;
                 }
             } 
-        }
-}         
+           
 static void searchVehicle(){
     System.out.println("Enter Vehicle ID to Search:");
     int searchId = sc.nextInt();
@@ -230,5 +229,5 @@ public static void main(String[] args) {
 
     } while (choice != 0);
 }
-}
+        }
     
