@@ -188,14 +188,14 @@ static void deleteVehicle(){
     }
     
 }
-}
+
 public static void main (String[]args){
 int choice;
 
         do {
 
             System.out.println("\n--- CAR AND BIKE MANAGEMENT SYSTEM ---");
-}
+
  System.out.println("1. Add Vehicle");
             System.out.println("2. Display Vehicles");
             System.out.println("3. Bubble Sort By Price");
@@ -240,5 +240,19 @@ int choice;
                     deleteVehicle();
                     break;
 
-                
+                 case 0:
+                    System.out.println("Program Ended!");
+                    break;
+
+                default:
+                    System.out.println("Invalid Choice!");
+            }
+
+        } while (choice != 0);
+    }
+
 }
+
+
+                
+
