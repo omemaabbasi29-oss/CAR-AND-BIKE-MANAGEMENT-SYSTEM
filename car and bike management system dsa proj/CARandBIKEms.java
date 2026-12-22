@@ -222,4 +222,23 @@ int choice;
                 case 3:
                     bubbleSort();
                     break;
+
+
+                case 4:
+                    insertionSort();
+                    break;
+
+                case 5:
+                    selectionSort();
+                    break;
+
+                case 6:
+                    searchVehicle();
+                    break;
+
+                case 7:
+                    deleteVehicle();
+                    break;
+
+                
 }
