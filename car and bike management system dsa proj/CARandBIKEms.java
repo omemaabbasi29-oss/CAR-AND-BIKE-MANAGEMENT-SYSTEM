@@ -196,5 +196,9 @@ int choice;
 
             System.out.println("\n--- CAR AND BIKE MANAGEMENT SYSTEM ---");
 }
-
+ System.out.println("1. Add Vehicle");
+            System.out.println("2. Display Vehicles");
+            System.out.println("3. Bubble Sort By Price");
+            System.out.println("4. Insertion Sort By Price");
+            System.out.println("5. Selection Sort By ID");
 }
