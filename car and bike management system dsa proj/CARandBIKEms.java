@@ -239,19 +239,23 @@ int choice;
                 case 7:
                     deleteVehicle();
                     break;
-
-                 case 0:
-                    System.out.println("Program Ended!");
-                    break;
-
+               
+                case 0:
+                System.out.println("Exiting the program");
+                break;
+                
                 default:
-                    System.out.println("Invalid Choice!");
+                    System.out.println("Invalid choice");
+             {
+
+             }while(choice!=0);
             }
+        }    
 
-        } while (choice != 0);
-    }
+                   
 
-}
+
+             
 
 
                 
