@@ -154,7 +154,8 @@ static void selectionSort() {
                     minIndex = j;
                 }
             } 
-           
+        }
+}         
 static void searchVehicle(){
     System.out.println("Enter Vehicle ID to Search:");
     int searchId = sc.nextInt();
@@ -181,14 +182,16 @@ static void deleteVehicle(){
                break;
             
         }   
-    }
+    }s
     if (found==false){
         System.out.println("Vehicle not found");
     }
     
 }
 
-public static void main(String[] args) {
+public static void main (String[]args){
+    
+}
 
     int choice;
 
@@ -206,28 +209,8 @@ public static void main(String[] args) {
         choice = sc.nextInt();
 
         switch (choice) {
+            
 
-            case 1:
-                addVehicle();
-                break;
+            
 
-            case 2:
-                displayVehicles();
-                break;
-
-            case 3:
-                bubbleSort();
-                break;
-
-            case 0:
-                System.out.println("Program Ended!");
-                break;
-
-            default:
-                System.out.println("Invalid Choice!");
-        }
-
-    } while (choice != 0);
-}
-        }
-    
+            
