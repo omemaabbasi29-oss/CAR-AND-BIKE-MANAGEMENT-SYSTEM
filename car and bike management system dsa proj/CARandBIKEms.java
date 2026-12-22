@@ -201,4 +201,11 @@ int choice;
             System.out.println("3. Bubble Sort By Price");
             System.out.println("4. Insertion Sort By Price");
             System.out.println("5. Selection Sort By ID");
+            System.out.println("6. Search Vehicle");
+            System.out.println("7. Delete Vehicle");
+            System.out.println("0. Exit");
+
+            System.out.print("Enter Your Choice: ");
+
+            choice = sc.nextInt();
 }
