@@ -182,15 +182,19 @@ static void deleteVehicle(){
                break;
             
         }   
-    }s
+    }
     if (found==false){
         System.out.println("Vehicle not found");
     }
     
 }
-
+}
 public static void main (String[]args){
+int choice;
 
+        do {
+
+            System.out.println("\n--- CAR AND BIKE MANAGEMENT SYSTEM ---");
 }
 
-            
+}
