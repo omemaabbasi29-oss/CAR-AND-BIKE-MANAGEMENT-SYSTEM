@@ -154,8 +154,14 @@ static void selectionSort() {
                     minIndex = j;
                 }
             } 
+           if (minIndex != i) {
+                Vehicle temp = vehicles.get(i);
+                vehicles.set(i, vehicles.get(minIndex));
+                vehicles.set(minIndex, temp);
+            }
         }
-}         
+        System.out.println("Vehicles Sorted By ID Using Selection Sort!");
+    }         
 static void searchVehicle(){
     System.out.println("Enter Vehicle ID to Search:");
     int searchId = sc.nextInt();
