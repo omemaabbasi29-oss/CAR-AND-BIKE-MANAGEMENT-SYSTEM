@@ -252,13 +252,12 @@ int choice;
                 
                 default:
                     System.out.println("Invalid choice");
-             {
+             }
 
-             }while(choice!=0);
-            }
-        }    
-    }
-}    
+             } while(choice!=0);
+
+             }  
+}  
                    
 
 
