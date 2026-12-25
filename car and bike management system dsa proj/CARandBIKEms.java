@@ -249,7 +249,7 @@ static void displayWaitingList(){
         }
     } 
 static void processnextrequest(){
-    if(front==-1){
+    if(rear==-1){
         System.out.println("Waiting list is empty");
         return;
     }
