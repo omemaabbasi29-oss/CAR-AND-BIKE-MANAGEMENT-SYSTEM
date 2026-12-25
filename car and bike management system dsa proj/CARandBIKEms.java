@@ -52,7 +52,7 @@ class Bike extends Vehicle{
       System.out.println("ENGINE CC" + engineCC);
    }
 }
-public class CARandBIKEms {
+class CARandBIKEms {
 
 static Scanner sc = new Scanner(System.in);
 
@@ -176,7 +176,4 @@ public static void main(String[] args) {
     } while (choice != 0);
 }
 }
-
-
-
-
+    
