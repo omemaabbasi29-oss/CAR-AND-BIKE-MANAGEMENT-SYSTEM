@@ -288,6 +288,10 @@ int choice;
                 case 7:
                     deleteVehicle();
                     break;
+
+                case 8:
+                    addWaitingRequest();
+                    break;
                
                 case 0:
                 System.out.println("Exiting the program");
