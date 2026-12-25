@@ -182,8 +182,8 @@ static void deleteVehicle(){
     int deleteID=sc.nextInt();
     boolean found=false;
     for(int i=0; i<vehicles.size(); i++){
-        if(vehicles.get(i)==deleteID){
-            vehicles.remove(id);
+        if(vehicles.get(i).id==deleteID){
+            vehicles.remove(i);
                found=true;
                break;
             
@@ -257,7 +257,8 @@ int choice;
              }while(choice!=0);
             }
         }    
-
+    }
+}    
                    
 
 
