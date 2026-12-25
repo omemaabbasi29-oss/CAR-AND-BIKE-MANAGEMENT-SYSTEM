@@ -52,6 +52,14 @@ class Bike extends Vehicle{
       System.out.println("ENGINE CC" + engineCC);
    }
 }
+class WaitingRequest {
+    String customerName;
+    String vehicleName;
+
+    WaitingRequest(String customerName, String vehicleName) {
+        this.customerName = customerName;
+        this.vehicleName = vehicleName;
+    }
 class CARandBIKEms {
 
 static Scanner sc = new Scanner(System.in);
