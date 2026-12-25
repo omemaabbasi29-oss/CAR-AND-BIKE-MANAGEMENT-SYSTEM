@@ -235,6 +235,20 @@ static void deleteVehicle(){
 
         System.out.println("Request Added to Waiting List!");
 }
+static void displayWaitingList(){
+    if(rear==-1){
+        System.out.println("Waiting list is empty");
+        return;
+    }
+    else{
+        System.out.println("Waiting list");
+        for(int i=front; i<=rear; i++){
+            queue[i].display();
+            System.out.println("-----------------");
+        }
+        }
+    }
+   
 public static void main (String[]args){
 int choice;
 
@@ -313,4 +327,3 @@ int choice;
 
                 
 
->>>>>>> f34d529605d8b6f4d01ffcef82000b74b2fab60c
