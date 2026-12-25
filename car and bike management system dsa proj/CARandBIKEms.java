@@ -221,6 +221,11 @@ static void deleteVehicle(){
         }
 
         sc.nextLine();
+        System.out.print("Enter Customer Name: ");
+        String customerName = sc.nextLine();
+
+        System.out.print("Enter Vehicle Name: ");
+        String vehicleName = sc.nextLine();
 public static void main (String[]args){
 int choice;
 
