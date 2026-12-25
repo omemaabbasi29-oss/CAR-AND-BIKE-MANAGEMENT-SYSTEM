@@ -74,18 +74,21 @@ static ArrayList<Vehicle> vehicles = new ArrayList<Vehicle>();
 static WaitingRequest queue[] = new WaitingRequest[5];
     static int front = 0;
     static int rear = -1;
-
+   
 static void addVehicle() {
-
     System.out.println("1. Add Car");
     System.out.println("2. Add Bike");
-
     int choice = sc.nextInt();
+
+    
+    if (choice != 1 && choice != 2) {
+        System.out.println("Invalid Choice!");
+        return;
+    }
 
     System.out.print("Enter ID: ");
     int id = sc.nextInt();
-
-    sc.nextLine();
+    sc.nextLine();   
 
     System.out.print("Enter Name: ");
     String name = sc.nextLine();
@@ -94,25 +97,15 @@ static void addVehicle() {
     double price = sc.nextDouble();
 
     if (choice == 1) {
-
         System.out.print("Enter Seats: ");
         int seats = sc.nextInt();
-
         vehicles.add(new Car(id, name, "Car", price, seats));
-
         System.out.println("Car Added Successfully!");
-
-    } else if (choice == 2) {
-
+    } else {
         System.out.print("Enter Engine CC: ");
         int engineCC = sc.nextInt();
-
         vehicles.add(new Bike(id, name, "Bike", price, engineCC));
-
         System.out.println("Bike Added Successfully!");
-
-    } else {
-        System.out.println("Invalid Choice!");
     }
 }
 
