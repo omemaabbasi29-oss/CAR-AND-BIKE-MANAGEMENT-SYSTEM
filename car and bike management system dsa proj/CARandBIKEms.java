@@ -248,7 +248,24 @@ static void displayWaitingList(){
         }
         }
     }
-   
+void processnextrequest(){
+    if(front==-1){
+        System.out.println("Waiting list is empty");
+        return;
+    }
+    else{
+        System.out.println("Processing request for customer");
+        queue[front].display();
+        
+        for(int i=front; i<rear; i++){
+            queue[i]=queue[i+1];
+        }
+        queue[rear]=null;
+        rear--;
+        
+        System.out.println("Request processed and removed from waiting list");
+    }    
+}   
 public static void main (String[]args){
 int choice;
 
