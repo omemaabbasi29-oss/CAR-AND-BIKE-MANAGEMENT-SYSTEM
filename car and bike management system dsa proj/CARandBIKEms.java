@@ -226,6 +226,15 @@ static void deleteVehicle(){
 
         System.out.print("Enter Vehicle Name: ");
         String vehicleName = sc.nextLine();
+
+        WaitingRequest request =
+            new WaitingRequest(customerName, vehicleName);
+
+        rear++;
+        queue[rear] = request;
+
+        System.out.println("Request Added to Waiting List!");
+}
 public static void main (String[]args){
 int choice;
 
