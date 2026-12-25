@@ -247,8 +247,8 @@ static void displayWaitingList(){
             System.out.println("-----------------");
         }
         }
-    }
-void processnextrequest(){
+    } 
+static void processnextrequest(){
     if(front==-1){
         System.out.println("Waiting list is empty");
         return;
@@ -323,7 +323,14 @@ int choice;
                 case 8:
                     addWaitingRequest();
                     break;
-               
+
+                case 9:
+                    displayWaitingList();
+                    break;    
+                case 10:
+                    processnextrequest();
+                    break;    
+            
                 case 0:
                 System.out.println("Exiting the program");
                 break;
