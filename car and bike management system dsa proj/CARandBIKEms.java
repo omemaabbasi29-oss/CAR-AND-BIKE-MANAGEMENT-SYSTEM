@@ -71,6 +71,10 @@ static Scanner sc = new Scanner(System.in);
 
 static ArrayList<Vehicle> vehicles = new ArrayList<Vehicle>();
 
+static WaitingRequest queue[] = new WaitingRequest[5];
+    static int front = 0;
+    static int rear = -1;
+
 static void addVehicle() {
 
     System.out.println("1. Add Car");
