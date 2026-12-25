@@ -60,6 +60,11 @@ class WaitingRequest {
         this.customerName = customerName;
         this.vehicleName = vehicleName;
     }
+void display() {
+        System.out.println("Customer Name: " + customerName);
+        System.out.println("Requested Vehicle: " + vehicleName);
+    }
+}
 class CARandBIKEms {
 
 static Scanner sc = new Scanner(System.in);
