@@ -153,6 +153,10 @@ for (int i = 1; i < vehicles.size(); i++){
 }
 System.out.println("Vehicles Sorted By Price Using Insertion Sort!");
 }
+<<<<<<< HEAD
+}
+    
+=======
 
 static void selectionSort() {
         for (int i = 0; i < vehicles.size() - 1; i++) {
@@ -274,3 +278,4 @@ int choice;
 
                 
 
+>>>>>>> f34d529605d8b6f4d01ffcef82000b74b2fab60c
