@@ -164,25 +164,29 @@ System.out.println("Vehicles Sorted By Price Using Insertion Sort!");
 }
 
 static void selectionSort() {
-    for (int i = 0; i < vehicles.size(); i++) {
+    int i = 0;
+    while (i < vehicles.size()) {
 
-        // finding least id from i
         Vehicle smallest = vehicles.get(i);
         int index = i;
 
-        for (int j = i + 1; j < vehicles.size(); j++) {
+        int j = i + 1;
+        while (j < vehicles.size()) {
             if (vehicles.get(j).id < smallest.id) {
                 smallest = vehicles.get(j);
                 index = j;
             }
+            j++;
         }
 
-        // swapping
+        // deal swaps
         vehicles.set(index, vehicles.get(i));
         vehicles.set(i, smallest);
+        i++;
     }
     System.out.println("Vehicles Sorted By ID!");
 }
+        
 static void searchVehicle(){
     System.out.println("Enter Vehicle ID to Search:");
     int searchId = sc.nextInt();
