@@ -133,47 +133,141 @@ static void bubbleSort() {
 
     System.out.println("Vehicles Sorted By Price!");
 }
-
-public static void main(String[] args) {
-
-    int choice;
-
-    do {
-
-        System.out.println("\n--- CAR AND BIKE MANAGEMENT SYSTEM ---");
-
-        System.out.println("1. Add Vehicle");
-        System.out.println("2. Display Vehicles");
-        System.out.println("3. Sort Vehicles By Price");
-        System.out.println("0. Exit");
-
-        System.out.print("Enter Your Choice: ");
-
-        choice = sc.nextInt();
-
-        switch (choice) {
-
-            case 1:
-                addVehicle();
-                break;
-
-            case 2:
-                displayVehicles();
-                break;
-
-            case 3:
-                bubbleSort();
-                break;
-
-            case 0:
-                System.out.println("Program Ended!");
-                break;
-
-            default:
-                System.out.println("Invalid Choice!");
+static void insertionSort(){
+for (int i = 1; i < vehicles.size(); i++){
+     Vehicle key = vehicles.get(i);
+        int j = i - 1;
+        while (j >= 0 && vehicles.get(j).price > key.price) {
+            vehicles.set(j + 1, vehicles.get(j));
+            j--;
         }
-
-    } while (choice != 0);
+    vehicles.set(j + 1, key);
 }
+System.out.println("Vehicles Sorted By Price Using Insertion Sort!");
+}
+<<<<<<< HEAD
 }
     
+=======
+
+static void selectionSort() {
+        for (int i = 0; i < vehicles.size() - 1; i++) {
+            int minIndex = i;
+           for (int j = i + 1; j < vehicles.size(); j++) {
+                if (vehicles.get(j).id < vehicles.get(minIndex).id) {
+                    minIndex = j;
+                }
+            } 
+           if (minIndex != i) {
+                Vehicle temp = vehicles.get(i);
+                vehicles.set(i, vehicles.get(minIndex));
+                vehicles.set(minIndex, temp);
+            }
+        }
+        System.out.println("Vehicles Sorted By ID Using Selection Sort!");
+    }         
+static void searchVehicle(){
+    System.out.println("Enter Vehicle ID to Search:");
+    int searchId = sc.nextInt();
+    boolean found=false;
+    for (int i=0; i<vehicles.size(); i++){
+        if (vehicles.get(i).id==searchId){
+            vehicles.get(i).showdisplay();
+            found=true;
+            break;
+        }
+    }
+    if (!found){
+        System.out.println("Vehicle Not Found!");        
+    }
+}
+static void deleteVehicle(){
+    System.out.println("Enter vehicle ID to delete:");
+    int deleteID=sc.nextInt();
+    boolean found=false;
+    for(int i=0; i<vehicles.size(); i++){
+        if(vehicles.get(i).id==deleteID){
+            vehicles.remove(i);
+               found=true;
+               break;
+            
+        }   
+    }
+    if (found==false){
+        System.out.println("Vehicle not found");
+    }
+    
+}
+
+public static void main (String[]args){
+int choice;
+
+        do {
+
+            System.out.println("\n--- CAR AND BIKE MANAGEMENT SYSTEM ---");
+
+ System.out.println("1. Add Vehicle");
+            System.out.println("2. Display Vehicles");
+            System.out.println("3. Bubble Sort By Price");
+            System.out.println("4. Insertion Sort By Price");
+            System.out.println("5. Selection Sort By ID");
+            System.out.println("6. Search Vehicle");
+            System.out.println("7. Delete Vehicle");
+            System.out.println("0. Exit");
+
+            System.out.print("Enter Your Choice: ");
+
+            choice = sc.nextInt();
+
+             switch (choice) {
+
+                case 1:
+                    addVehicle();
+                    break;
+
+                case 2:
+                    displayVehicles();
+                    break;
+
+                case 3:
+                    bubbleSort();
+                    break;
+
+
+                case 4:
+                    insertionSort();
+                    break;
+
+                case 5:
+                    selectionSort();
+                    break;
+
+                case 6:
+                    searchVehicle();
+                    break;
+
+                case 7:
+                    deleteVehicle();
+                    break;
+               
+                case 0:
+                System.out.println("Exiting the program");
+                break;
+                
+                default:
+                    System.out.println("Invalid choice");
+             }
+
+             } while(choice!=0);
+
+             }  
+}  
+                   
+
+
+             
+
+
+                
+
+>>>>>>> f34d529605d8b6f4d01ffcef82000b74b2fab60c
