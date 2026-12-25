@@ -162,10 +162,7 @@ for (int i = 1; i < vehicles.size(); i++){
 }
 System.out.println("Vehicles Sorted By Price Using Insertion Sort!");
 }
-<<<<<<< HEAD
-}
-    
-=======
+
 
 static void selectionSort() {
         for (int i = 0; i < vehicles.size() - 1; i++) {
@@ -216,6 +213,14 @@ static void deleteVehicle(){
     
 }
 
+ static void addWaitingRequest() {
+
+        if (rear == queue.length - 1) {
+            System.out.println("Waiting List is Full!");
+            return;
+        }
+
+        sc.nextLine();
 public static void main (String[]args){
 int choice;
 
