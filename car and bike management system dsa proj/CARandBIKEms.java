@@ -249,6 +249,9 @@ int choice;
             System.out.println("5. Selection Sort By ID");
             System.out.println("6. Search Vehicle");
             System.out.println("7. Delete Vehicle");
+            System.out.println("8. Insert Waiting Request");
+            System.out.println("9. Display Waiting List");
+            System.out.println("10. Process Next Request");
             System.out.println("0. Exit");
 
             System.out.print("Enter Your Choice: ");
