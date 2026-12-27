@@ -210,6 +210,7 @@ static void deleteVehicle(){
     if (found==false){
         System.out.println("Vehicle not found");
     }
+    System.out.println("Vehicle deleted successfully");
     
 }
 
