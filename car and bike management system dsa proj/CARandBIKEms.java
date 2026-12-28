@@ -308,14 +308,13 @@ int choice;
  System.out.println("1. Add Vehicle");
             System.out.println("2. Display Vehicles");
             System.out.println("3. Bubble Sort By Price");
-            System.out.println("4. Insertion Sort By Price");
-            System.out.println("5. Selection Sort By ID");
-            System.out.println("6. Search Vehicle");
-            System.out.println("7. Delete Vehicle");
-            System.out.println("8. Insert Waiting Request");
-            System.out.println("9. Display Waiting List");
-            System.out.println("10. Process Next Request");
-            System.out.println("11. Update Vehicle Status");
+            System.out.println("4. Selection Sort By ID");
+            System.out.println("5. Search Vehicle");
+            System.out.println("6. Delete Vehicle");
+            System.out.println("7. Insert Waiting Request");
+            System.out.println("8. Display Waiting List");
+            System.out.println("9. Process Next Request");
+            System.out.println("10. Update Vehicle Status");
             System.out.println("0. Exit");
 
             System.out.print("Enter Your Choice: ");
@@ -336,34 +335,29 @@ int choice;
                     bubbleSort();
                     break;
 
-
                 case 4:
-                    insertionSort();
-                    break;
-
-                case 5:
                     selectionSort();
                     break;
 
-                case 6:
+                case 5:
                     searchVehicle();
                     break;
 
-                case 7:
+                case 6:
                     deleteVehicle();
                     break;
 
-                case 8:
+                case 7:
                     addWaitingRequest();
                     break;
 
-                case 9:
+                case 8:
                     displayWaitingList();
                     break;    
-                case 10:
+                case 9:
                     processnextrequest();
                     break;    
-                case 11:
+                case 10:
                     updateVehicleStatus();
                     break;    
                 case 0:
@@ -378,11 +372,5 @@ int choice;
 
              }  
 }  
-                   
-
-
-             
-
-
                 
 
