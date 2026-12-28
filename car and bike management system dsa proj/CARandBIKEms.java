@@ -142,18 +142,6 @@ static void bubbleSort() {
 
     System.out.println("Vehicles Sorted By Price!");
 }
-static void insertionSort(){
-for (int i = 1; i < vehicles.size(); i++){
-     Vehicle key = vehicles.get(i);
-        int j = i - 1;
-        while (j >= 0 && vehicles.get(j).price > key.price) {
-            vehicles.set(j + 1, vehicles.get(j));
-            j--;
-        }
-    vehicles.set(j + 1, key);
-}
-System.out.println("Vehicles Sorted By Price Using Insertion Sort!");
-}
 
 static void selectionSort() {
     int i = 0;
