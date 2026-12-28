@@ -4,31 +4,23 @@ int id;
 String name;
 String type; 
 double price;
-boolean rented; 
+String status;
 
 Vehicle (int id,String name,String type,double price){
 this.id=id;
 this.name=name;
 this.type=type;
 this.price=price; 
-this.rented=false;
+this.status = "Under Repair";
 } 
-
 void showdisplay(){
 System.out.println("ID" + id );
 System.out.println("NAME OF THE VEHICLE " + name);
 System.out.println("TYPE OF VEHICLE" + type);
-System.out.println("PRICE OF RENTING"+ price);
-
-if(rented==true){
-   System.out.println("STATUS" + "IT IS RENTED");
-}
-else{
-   System.out.println("STATUS" + "IT IS AVAILABLE");
+System.out.println("PRICE: " + price);
+System.out.println("STATUS: " + status);
 }
 }
-   } 
-
 class Car extends Vehicle{
    int seats;
    Car(int id,String name,String type,double price,int seats){
@@ -88,8 +80,15 @@ static void addVehicle() {
 
     System.out.print("Enter ID: ");
     int id = sc.nextInt();
-    sc.nextLine();   
+    
 
+    for (int i = 0; i < vehicles.size(); i++) {
+    if (vehicles.get(i).id == id) {
+        System.out.println("ID already exists!");
+        return;
+    }
+}
+sc.nextLine();
     System.out.print("Enter Name: ");
     String name = sc.nextLine();
 
@@ -207,11 +206,55 @@ static void deleteVehicle(){
             
         }   
     }
-    if (found==false){
-        System.out.println("Vehicle not found");
-    }
+   if (found) {
     System.out.println("Vehicle deleted successfully");
-    
+}
+else {
+    System.out.println("Vehicle not found");
+}
+
+}
+static void updateVehicleStatus() {
+
+    System.out.println("Enter Vehicle ID:");
+    int searchId = sc.nextInt();
+
+    boolean found = false;
+
+    for (int i = 0; i < vehicles.size(); i++) {
+
+        if (vehicles.get(i).id == searchId) {
+
+            System.out.println("1. Under Repair");
+            System.out.println("2. Ready for Delivery");
+            System.out.println("3. Delivered");
+
+            System.out.println("Enter Choice:");
+            int choice = sc.nextInt();
+
+            if (choice == 1) {
+                vehicles.get(i).status = "Under Repair";
+            }
+            else if (choice == 2) {
+                vehicles.get(i).status = "Ready for Delivery";
+            }
+            else if (choice == 3) {
+                vehicles.get(i).status = "Delivered";
+            }
+            else {
+                System.out.println("Invalid Choice!");
+                return;
+            }
+
+            System.out.println("Status Updated!");
+            found = true;
+            break;
+        }
+    }
+
+    if (!found) {
+        System.out.println("Vehicle Not Found!");
+    }
 }
 
  static void addWaitingRequest() {
@@ -284,6 +327,7 @@ int choice;
             System.out.println("8. Insert Waiting Request");
             System.out.println("9. Display Waiting List");
             System.out.println("10. Process Next Request");
+            System.out.println("11. Update Vehicle Status");
             System.out.println("0. Exit");
 
             System.out.print("Enter Your Choice: ");
@@ -331,7 +375,9 @@ int choice;
                 case 10:
                     processnextrequest();
                     break;    
-            
+                case 11:
+                    updateVehicleStatus();
+                    break;    
                 case 0:
                 System.out.println("Exiting the program");
                 break;
